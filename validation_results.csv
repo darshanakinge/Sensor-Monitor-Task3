@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,NORMAL,NORMAL,PASS,Value 42 is below threshold 60
+T02,Missing or empty input,INVALID,INVALID,PASS,Sensor value is empty
+T03,Constraint violation,ALERT,ALERT,PASS,Value 87 exceeds threshold 48

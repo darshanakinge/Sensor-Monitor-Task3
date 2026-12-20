@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Process 24 valid records successfully,"24 processed, 0 rejected, 11 normal, 13 alert",PASS,01_Terminal_Successful_Run.png
+T02,Missing or empty input,Input file not found error,Simulation Error: Input file not found,PASS,04_Missing_Input_Test.png
+T03,Constraint violation,Reject negative reading and process valid reading,"1 processed, 1 rejected, 1 alert","	PASS",05_Constraint_Violation_Test.png
